@@ -12,8 +12,8 @@ description: 我的教育背景、工作/项目经历时间线。
 <div class="timeline">
   <div class="timeline-item reveal">
     <div class="t-time">2022.2 — 至今</div>
-    <div class="t-title">算法高级工程师 / Committer</div>
-    <div class="t-org">华为技术有限公司</div>
+    <div class="t-title">华为技术有限公司</div>
+    <div class="t-org">算法高级工程师 / Committer</div>
     <div class="t-desc">
       <ul style="margin: 8px 0 0 18px; padding: 0; line-height: 1.75;">
         <li>触控算法交付：负责华为旗舰机自研 THP 触控算法开发和交付，覆盖上亿台终端设备，主导纯鸿蒙编译适配，熟悉鸿蒙/安卓事件上报全流程；熟悉信号处理、滤波、抑噪、基线跟踪、补偿等算法，独立完成触控产品的算法设计、开发优化、性能功耗评估和改进。</li>
@@ -26,15 +26,15 @@ description: 我的教育背景、工作/项目经历时间线。
 
   <div class="timeline-item reveal">
     <div class="t-time">2020.9 — 2021.12</div>
-    <div class="t-title">理学硕士 · Advanced Technology for Financial Computing（一等学位）</div>
-    <div class="t-org">爱丁堡大学 · 信息学院</div>
+    <div class="t-title">爱丁堡大学 · 信息学院</div>
+    <div class="t-org">理学硕士 · Advanced Technology for Financial Computing（一等学位）</div>
     <div class="t-desc">课程：机器学习应用 | 自然语言处理 | 数据科学语言技术 | 数据驱动的行为分析 | 区块链和分布式</div>
   </div>
 
   <div class="timeline-item reveal">
     <div class="t-time">2016.9 — 2020.6</div>
-    <div class="t-title">理学学士 · 信息与计算科学（前 20%）</div>
-    <div class="t-org">华东理工大学 · 理学院</div>
+    <div class="t-title">华东理工大学 · 理学院</div>
+    <div class="t-org">理学学士 · 信息与计算科学</div>
     <div class="t-desc">荣誉：优秀奖学金（2016-2019）、社会工作奖 A 等、优秀团干部、优秀学生干部（2018）。<br>课程：数学分析 | 概率论 | 数理统计 | 数据结构与算法 | 数据库 | 操作系统</div>
   </div>
 </div>
