@@ -1,10 +1,10 @@
 # 站点基本信息
 title: "我的个人网站"
-email: your-email@example.com
+email: qf.chen25@qq.com
 description: >-
   个人网站：学习笔记、心得体会、个人经历。用于个人展示与求职。
 baseurl: ""  # 如果你的仓库名是 <username>.github.io，保持为空；否则填 "/仓库名"
-url: "https://your-username.github.io"
+url: "https://chenqifan25.github.io/"
 
 # 站点维护者
 author:
@@ -12,15 +12,15 @@ author:
   title: "你的职位 / 求职意向"
   avatar: "/assets/images/avatar.jpg"
   location: "中国 · 上海"
-  email: "your-email@example.com"
-  github: "your-username"
+  email: "qf.chen25@qq.com"
+  github: "ChenQifan25"
   linkedin: ""
   wechat: ""
 
 # 社交链接
 social_links:
-  github: "https://github.com/your-username"
-  linkedin: "https://www.linkedin.com/in/your-username"
+  github: "https://github.com/ChenQifan25"
+  linkedin: ""
 
 # 构建环境
 permalink: /:categories/:year/:month/:day/:title/
