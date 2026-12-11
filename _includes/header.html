@@ -1,0 +1,19 @@
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="{{ site.baseurl }}/">
+      {{ site.title | truncate: 12 }}{% unless site.title.size > 12 %}<span class="dot">.</span>{% endunless %}
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="{{ site.baseurl }}/" {% if page.url == "/" or page.url == "" %}class="active"{% endif %}>首页</a></li>
+        <li><a href="{{ site.baseurl }}/notes/" {% if page.url contains "/notes" %}class="active"{% endif %}>学习笔记</a></li>
+        <li><a href="{{ site.baseurl }}/reflections/" {% if page.url contains "/reflections" %}class="active"{% endif %}>心得体会</a></li>
+        <li><a href="{{ site.baseurl }}/experience/" {% if page.url contains "/experience" %}class="active"{% endif %}>个人经历</a></li>
+        <li><a href="{{ site.baseurl }}/about/" {% if page.url contains "/about" %}class="active"{% endif %}>关于我</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
