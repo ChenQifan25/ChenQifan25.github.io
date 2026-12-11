@@ -1,0 +1,51 @@
+# 站点基本信息
+title: "我的个人网站"
+email: your-email@example.com
+description: >-
+  个人网站：学习笔记、心得体会、个人经历。用于个人展示与求职。
+baseurl: ""  # 如果你的仓库名是 <username>.github.io，保持为空；否则填 "/仓库名"
+url: "https://your-username.github.io"
+
+# 站点维护者
+author:
+  name: "你的名字"
+  title: "你的职位 / 求职意向"
+  avatar: "/assets/images/avatar.jpg"
+  location: "中国 · 你的城市"
+  email: "your-email@example.com"
+  github: "your-username"
+  linkedin: ""
+  wechat: ""
+
+# 社交链接
+social_links:
+  github: "https://github.com/your-username"
+  linkedin: "https://www.linkedin.com/in/your-username"
+
+# 构建环境
+permalink: /:categories/:year/:month/:day/:title/
+markdown: kramdown
+highlighter: rouge
+
+# 布局中用于各个板块的分类
+collections:
+  notes:
+    output: true
+    permalink: /notes/:title/
+  reflections:
+    output: true
+    permalink: /reflections/:title/
+
+# 插件
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# 排除文件
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - vendor
